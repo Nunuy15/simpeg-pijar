@@ -111,7 +111,9 @@ Aplikasi sistem kepegawaian berbasis web yang dibangun menggunakan CodeIgniter 4
 
 ### Panduan Lengkap
 
-Untuk panduan instalasi dan troubleshooting yang lebih detail, lihat: **[PANDUAN_JALANKAN.md](PANDUAN_JALANKAN.md)**
+Untuk panduan instalasi dan troubleshooting yang lebih detail, lihat:
+- **[PANDUAN_JALANKAN.md](PANDUAN_JALANKAN.md)** - Panduan instalasi lengkap
+- **[INSTALASI_WINDOWS.md](INSTALASI_WINDOWS.md)** - Panduan instalasi tools untuk Windows (Git, PHP, Composer, MySQL)
 
 ## Default Login
 

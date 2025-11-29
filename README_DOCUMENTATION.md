@@ -44,9 +44,25 @@ Panduan lengkap dan detail untuk menjalankan aplikasi.
 
 ---
 
+### 4. [INSTALASI_WINDOWS.md](INSTALASI_WINDOWS.md)
+Panduan instalasi tools development untuk Windows.
+
+**Isi:**
+- Instalasi Git & Git Bash
+- Instalasi PHP 8.0+
+- Instalasi Composer
+- Instalasi MySQL (standalone atau XAMPP)
+- Instalasi Visual Studio Code
+- Setup PATH environment variable
+- Troubleshooting khusus Windows
+
+**Untuk**: Developer Windows yang baru setup development environment
+
+---
+
 ## 🗄️ Dokumentasi Database
 
-### 4. [DATABASE.md](DATABASE.md)
+### 5. [DATABASE.md](DATABASE.md)
 Dokumentasi lengkap struktur database.
 
 **Isi:**
@@ -63,7 +79,7 @@ Dokumentasi lengkap struktur database.
 
 ## 🧩 Dokumentasi Modul
 
-### 5. [MODULES.md](MODULES.md)
+### 6. [MODULES.md](MODULES.md)
 Dokumentasi detail setiap modul aplikasi.
 
 **Isi:**
@@ -80,7 +96,7 @@ Dokumentasi detail setiap modul aplikasi.
 
 ## 🚀 Dokumentasi Deployment
 
-### 6. [DEPLOYMENT.md](DEPLOYMENT.md)
+### 7. [DEPLOYMENT.md](DEPLOYMENT.md)
 Panduan deployment ke server production.
 
 **Isi:**
@@ -98,7 +114,7 @@ Panduan deployment ke server production.
 
 ## 📊 Dokumentasi Status
 
-### 7. [STATUS.md](STATUS.md)
+### 8. [STATUS.md](STATUS.md)
 Status implementasi dan progress development.
 
 **Isi:**
@@ -123,6 +139,9 @@ Status implementasi dan progress development.
 ### Saya ingin mengerjakan modul tertentu
 → Baca: [MODULES.md](MODULES.md)
 
+### Saya menggunakan Windows dan belum install tools
+→ Baca: [INSTALASI_WINDOWS.md](INSTALASI_WINDOWS.md)
+
 ### Saya mengalami masalah instalasi
 → Baca: [PANDUAN_JALANKAN.md](PANDUAN_JALANKAN.md) (bagian Troubleshooting)
 
@@ -137,10 +156,11 @@ Status implementasi dan progress development.
 ## 📖 Urutan Membaca untuk Developer Baru
 
 1. **README.md** - Pahami overview project
-2. **QUICK_START.md** - Coba jalankan aplikasi
-3. **MODULES.md** - Pahami modul yang akan dikerjakan
-4. **DATABASE.md** - Pahami struktur data
-5. **STATUS.md** - Ketahui tugas yang perlu dikerjakan
+2. **INSTALASI_WINDOWS.md** - Install tools (jika menggunakan Windows)
+3. **QUICK_START.md** - Coba jalankan aplikasi
+4. **MODULES.md** - Pahami modul yang akan dikerjakan
+5. **DATABASE.md** - Pahami struktur data
+6. **STATUS.md** - Ketahui tugas yang perlu dikerjakan
 
 ---
 
